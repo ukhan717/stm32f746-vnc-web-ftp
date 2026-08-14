@@ -1,0 +1,2 @@
+# SEGGER sources mix LF and CRLF. Keep the bytes as shipped.
+* -text
