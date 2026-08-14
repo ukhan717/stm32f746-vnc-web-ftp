@@ -1,4 +1,4 @@
-# VncWsFtp
+# stm32f746-vnc-web-ftp
 
 VNC, web server and FTP running together on an STM32F746 Discovery, built on
 SEGGER's evaluation software.
