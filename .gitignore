@@ -1,0 +1,19 @@
+# Build output
+Output/
+*.o
+*.d
+*.map
+*.elf
+*.ind
+*.srec
+
+# IDE and editor state
+.vs/
+*.emSession
+*.vcxproj.user
+.vscode/
+.settings/
+
+# OS clutter
+.DS_Store
+Thumbs.db
